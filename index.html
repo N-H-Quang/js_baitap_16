@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+        @theme {
+        --color-clifford: #da373d;
+      }
+    </style>
+</head>
+
+<body>
+    <div class="container mx-auto px-4 flex flex-col">
+        <h1 class="text-3xl font-bold text-clifford mt-10">
+            Bài tập về nhà
+        </h1>
+        <input type="text" id="input" class="border border-gray-300 rounded p-2 mt-5  block"
+            placeholder="Nhap mang so">
+        <input type="text" id="realNumberInput" class="border border-gray-300 rounded p-2 mt-5  block"
+            placeholder="Nhap mang so thuc (VD: 1.5, 2, 3.7, 4)">
+        <button id="calculateButton" class="bg-blue-500 text-white px-4 py-2 rounded mt-5  block">Calculate</button>
+        <h1 class="font-bold mt-5">Tổng các số dương trong mảng: <span id="sumValue"></span></h1>
+        <h1 class="font-bold mt-5">Đếm có bao nhiêu số dương trong mảng: <span id="positiveValue"></span></h1>
+        <h1 class="font-bold mt-5">Tìm số nhỏ nhất trong mảng: <span id="minValue"></span></h1>
+        <h1 class="font-bold mt-5">Tìm số dương nhỏ nhất trong mảng: <span id="minPositiveValue"></span></h1>
+        <h1 class="font-bold mt-5">Tìm số chẵn cuối cùng trong mảng: <span id="finalEventValue"></span></h1>
+        <h1 class="font-bold mt-5">Đổi chỗ 2 giá trị trong mảng theo vị trí: 
+            <input type="number" id="index1" class="border border-gray-300 rounded p-2 w-32" placeholder="index 1">
+            <input type="number" id="index2" class="border border-gray-300 rounded p-2 w-32" placeholder="index 2">
+            <span id="swapValue"></span>
+        </h1>
+        <h1 class="font-bold mt-5">Sắp xếp mảng theo thứ tự tăng dần: <span id="sortValue"></span></h1>
+        <h1 class="font-bold mt-5">Tìm số nguyên tố đầu tiên trong mảng: <span id="primeValue"></span></h1>
+        <h1 class="font-bold mt-5">Số lượng số nguyên trong mảng số thực: <span id="integerCountValue"></span></h1>
+        <h1 class="font-bold mt-5">So sánh số dương và số âm: <span id="comparePositiveNegativeValue"></span></h1>
+    </div>
+    <script src="./main.js"></script>
+</body>
+
+</html>
